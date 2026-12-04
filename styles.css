@@ -629,7 +629,7 @@ button[type="submit"][disabled] {
 
 /* About us photo + story */
 
-.about-figure {
+.section.tinted > .about-figure {
   max-width: 173px;
   margin: 0 auto 28px;
 }
@@ -641,7 +641,7 @@ button[type="submit"][disabled] {
   border-radius: 10px;
 }
 
-.about-copy {
+.section.tinted > .about-copy {
   max-width: 44em;
   margin: 0 auto;
   color: var(--ink);

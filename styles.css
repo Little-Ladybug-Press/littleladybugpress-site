@@ -638,6 +638,7 @@ button[type="submit"][disabled] {
   display: block;
   width: 100%;
   height: auto;
+  border: 2px solid #4a7fb5;
   border-radius: 10px;
 }
 

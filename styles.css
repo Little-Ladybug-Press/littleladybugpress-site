@@ -421,7 +421,11 @@ h2 {
 
 .site-footer .wordmark { display: block; margin-bottom: 8px; }
 
-.site-footer .footer-contact { margin-top: 10px; }
+.site-footer .footer-contact {
+  margin-top: 12px;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
 
 /* Focus */
 

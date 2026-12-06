@@ -421,6 +421,8 @@ h2 {
 
 .site-footer .wordmark { display: block; margin-bottom: 8px; }
 
+.site-footer .footer-contact { margin-top: 10px; }
+
 /* Focus */
 
 a:focus-visible,

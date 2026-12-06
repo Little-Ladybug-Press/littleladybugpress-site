@@ -424,8 +424,10 @@ h2 {
 .site-footer .footer-contact {
   margin-top: 12px;
   font-size: 1.15rem;
-  color: var(--ink);
+  color: #c62828;
 }
+
+.site-footer .footer-contact a { color: inherit; }
 
 /* Focus */
 

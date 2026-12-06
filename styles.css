@@ -429,15 +429,6 @@ h2 {
 
 .site-footer .footer-contact a { color: inherit; }
 
-.hero-contact {
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 0.95rem;
-  font-weight: 600;
-  margin: 0 0 14px;
-}
-
-.hero-contact a { color: #c62828; }
-
 /* Focus */
 
 a:focus-visible,

@@ -403,6 +403,14 @@ h2 {
 
 .buy-inner { max-width: 34em; margin: 0 auto; }
 
+.buy-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 26px 0 18px;
+}
+
 .buy p { color: var(--ink-soft); }
 
 .small {
